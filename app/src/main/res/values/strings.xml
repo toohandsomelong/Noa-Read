@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Đọc chữ</string>
+
+    <string name="cd_settings">Cài đặt</string>
+    <string name="cd_torch">Đèn pin</string>
+    <string name="cd_shutter">Chụp ảnh</string>
+    <string name="cd_gallery">Chọn ảnh</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_speak">Đọc</string>
+    <string name="cd_stop">Dừng</string>
+
+    <string name="permission_title">Cần quyền máy ảnh</string>
+    <string name="permission_body">Ứng dụng cần dùng máy ảnh để đọc chữ.</string>
+    <string name="permission_grant">Cho phép</string>
+    <string name="permission_open_settings">Mở cài đặt</string>
+    <string name="capture_failed">Không chụp được ảnh</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_voice">Giọng đọc tiếng Việt</string>
+    <string name="voice_unknown">Đang kiểm tra...</string>
+    <string name="voice_ready">Đã có</string>
+    <string name="voice_missing">Chưa có</string>
+    <string name="settings_test_voice">NGHE THỬ</string>
+    <string name="settings_install_voice">CÀI GIỌNG</string>
+    <string name="settings_speed">Tốc độ đọc</string>
+    <string name="speed_slow">Chậm</string>
+    <string name="speed_normal">Vừa</string>
+    <string name="speed_fast">Nhanh</string>
+</resources>
